@@ -1,0 +1,6 @@
+google-api-python-client
+streamlit
+pandas
+groq
+python-dotenv
+plotly
